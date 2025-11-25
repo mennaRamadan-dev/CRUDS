@@ -1,0 +1,95 @@
+---<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap Demo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+    
+
+    <body>
+<div class="mb-3 w-75 mx-auto ">
+    
+<div class="form-floating my-3">
+  <input oninput="validateInputs(this)" type="text" class="form-control" id="ProductName" placeholder="name@example.com">
+  <div class="alert alert-danger p-2 mt-2 d-none">
+    Name should start with capital char then 2-10 chars
+  </div>
+  <label for="ProductName">Product Name</label>
+</div>
+
+
+<div class="form-floating my-3">
+  <input oninput="validateInputs(this)" type="number" class="form-control" id="ProductNum" placeholder="name@example.com" >
+    <div class="alert alert-danger p-2 mt-2 d-none">
+      Price must between 10-999999
+  </div>
+  <label for="Productnum">Product Price</label>
+</div>
+    
+
+
+<div class="form-floating my-3">
+  <input oninput="validateInputs(this)" list="list" type="text" class="form-control" id="ProductCategory" placeholder="name@example.com">
+    <div class="alert alert-danger p-2 mt-2 d-none">
+      Categories must be===>(tv,laptop,mobile,screen)
+  </div>
+  <label for="ProductCategory">Product Category</label>
+  <datalist id="list">
+    <option value="screen"></option>
+    <option value="Tv"></option>
+    <option value="mobile"></option>
+    <option value="labtop"></option>
+
+  </datalist>
+</div>
+
+
+<div class="form-floating my-3"> 
+    <textarea oninput="validateInputs(this)"  class="form-control" id="productDescription" placeholder="name@example.com"></textarea>
+      <div class="alert alert-danger p-2 mt-2 d-none">
+      Desc must be atleast 3 chars
+  </div>
+  <label for="productDescription">Product Description</label>
+</div>
+
+
+<div class="form-floating my-3">
+  <input oninput="validateInputs(this)" type="file" class="form-control" id="ProductImg" placeholder="name@example.com">
+  <label for="ProductImg"> Upload Product Img</label>
+</div> 
+
+
+<button id="add" onclick="addProduct()" class="btn btn-primary btn-lg my-1"> Add Product</button>
+<button onclick="update() " id="update" class="btn btn-warning btn-lg my-1 d-none"> Update Product</button>
+
+
+<input oninput="search()" type="search" id="search" class="form-control my-3" placeholder="search...">
+
+</div>
+
+
+
+
+
+
+  <div class="contianer my-5">
+    <div class="row" id="myRow"> 
+    </div>
+  </div>
+
+
+
+
+
+ 
+
+
+
+         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js" integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO" crossorigin="anonymous"></script>
+ <script src="index.js"></script>
+    </body>
+</html>
